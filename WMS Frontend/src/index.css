@@ -1,0 +1,269 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #f5f5f5;
+    --foreground: #171717;
+  }
+
+  html {
+    height: 100%;
+    overflow-x: hidden;
+  }
+
+  body {
+    @apply bg-gray-50 text-gray-900;
+    min-height: 100%;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+/* Ant Design customizations */
+.ant-layout {
+  background: transparent;
+  min-height: 100vh;
+}
+
+.ant-layout-content {
+  background: transparent;
+}
+
+/* Fixed sidebar styles */
+.ant-layout-sider-fixed {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  z-index: 100;
+}
+
+/* Sticky header styles */
+.ant-layout-header {
+  position: sticky !important;
+  top: 0;
+  z-index: 99;
+}
+
+/* Premium Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar - Minimalist & Premium */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.4);
+}
+
+/* Target Sidebar specifically for even better scrollbar */
+.ant-layout-sider-children {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.1) transparent;
+}
+
+.ant-layout-sider-children::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.ant-layout-sider-children::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Custom Sidebar Menu Professional Styling */
+.custom-sidebar-menu.ant-menu-dark {
+  background: transparent !important;
+  border: none !important;
+}
+
+.custom-sidebar-menu.ant-menu-dark .ant-menu-item,
+.custom-sidebar-menu.ant-menu-dark .ant-menu-submenu-title {
+  height: 48px !important;
+  line-height: 48px !important;
+  border-radius: 12px !important;
+  margin-bottom: 6px !important;
+  font-weight: 500 !important;
+  font-size: 0.92rem !important;
+  letter-spacing: 0.015em !important;
+  color: rgba(255, 255, 255, 0.7) !important;
+  margin-inline: 12px !important;
+  width: calc(100% - 24px) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+/* Hover Effect: Glow and Slide */
+.custom-sidebar-menu.ant-menu-dark .ant-menu-item:hover,
+.custom-sidebar-menu.ant-menu-dark .ant-menu-submenu-title:hover {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+  transform: translateX(6px);
+}
+
+/* Active/Selected State: Modern Gradient and Shadow */
+.custom-sidebar-menu.ant-menu-dark .ant-menu-item-selected {
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 8px 16px -4px rgba(37, 99, 235, 0.5) !important;
+  font-weight: 600 !important;
+  transform: translateX(4px);
+}
+
+/* Active indicator for selected items */
+.custom-sidebar-menu.ant-menu-dark .ant-menu-item-selected::after {
+  content: '';
+  position: absolute;
+  left: -12px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 24px;
+  width: 4px;
+  background: #60a5fa;
+  border-radius: 0 4px 4px 0;
+  border: none !important;
+  box-shadow: 0 0 8px #3b82f6;
+}
+
+/* Icon Styling */
+.custom-sidebar-menu.ant-menu-dark .ant-menu-item .anticon,
+.custom-sidebar-menu.ant-menu-dark .ant-menu-submenu-title .anticon {
+  font-size: 1.1rem !important;
+  transition: transform 0.3s ease !important;
+}
+
+.custom-sidebar-menu.ant-menu-dark .ant-menu-item:hover .anticon,
+.custom-sidebar-menu.ant-menu-dark .ant-menu-submenu-title:hover .anticon {
+  transform: scale(1.1);
+}
+
+.custom-sidebar-menu.ant-menu-dark .ant-menu-submenu-selected > .ant-menu-submenu-title {
+  color: #ffffff !important;
+  background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+.custom-sidebar-menu.ant-menu-dark .ant-menu-inline.ant-menu-sub {
+  background: rgba(0, 0, 0, 0.2) !important;
+  border-radius: 12px !important;
+  margin: 4px 12px 12px 28px !important;
+  padding: 6px 0 !important;
+  width: calc(100% - 40px) !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.custom-sidebar-menu.ant-menu-dark .ant-menu-sub .ant-menu-item {
+  height: 40px !important;
+  line-height: 40px !important;
+  margin-inline: 8px !important;
+  width: calc(100% - 16px) !important;
+  font-size: 0.88rem !important;
+  padding-left: 16px !important;
+  margin-bottom: 4px !important;
+}
+
+.custom-sidebar-menu.ant-menu-dark .ant-menu-sub .ant-menu-item-selected {
+  background: rgba(59, 130, 246, 0.2) !important;
+  color: #93c5fd !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.custom-sidebar-menu.ant-menu-dark .ant-menu-submenu-arrow {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.ant-layout-sider-collapsed .custom-sidebar-menu .ant-menu-item,
+.ant-layout-sider-collapsed .custom-sidebar-menu .ant-menu-submenu-title {
+  padding-inline: calc(50% - 11px) !important;
+  margin-inline: 8px !important;
+  width: calc(100% - 16px) !important;
+}
+
+.ant-layout-sider-collapsed .custom-sidebar-menu .ant-menu-item:hover,
+.ant-layout-sider-collapsed .custom-sidebar-menu .ant-menu-submenu-title:hover {
+  transform: none !important;
+}
+
+/* Spacious UI Adjustments */
+.ant-card {
+  @apply shadow-sm border-slate-100;
+  border-radius: 16px !important;
+}
+
+
+
+.ant-table {
+  @apply rounded-xl overflow-hidden;
+}
+
+.ant-table-thead > tr > th {
+  @apply bg-slate-50 font-bold text-slate-600;
+  padding: 16px 16px !important;
+  border-bottom: 2px solid #f1f5f9 !important;
+}
+
+.ant-table-tbody > tr > td {
+  padding: 14px 16px !important;
+  border-bottom: 1px solid #f1f5f9 !important;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background-color: #f8fafc !important;
+}
+
+/* Form spacing */
+.ant-form-item {
+  margin-bottom: 20px !important;
+}
+
+.ant-input, .ant-input-number, .ant-select-selector {
+  border-radius: 8px !important;
+}
+
+/* Animations */
+.animate-in {
+  animation-duration: 0.5s;
+  animation-fill-mode: both;
+}
+
+.fade-in {
+  animation-name: fadeIn;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

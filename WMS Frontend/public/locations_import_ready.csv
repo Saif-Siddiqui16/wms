@@ -1,0 +1,11 @@
+zoneId,zoneName,warehouseId,warehouseCode,warehouseName,locationName,name,code,aisle,rack,shelf,bin,locationType,pickSequence,maxWeight,heatSensitive
+,Zone A,,,London Hub,,,A1,1,A,E,1,BULK,10000,65,yes
+,Zone A,,,London Hub,,,A2,1,B,E,2,BULK,10000,70,no
+,Zone B,,,London Hub,,,B1,2,A,F,1,PICK,5000,30,yes
+,Zone B,,,London Hub,,,B2,2,B,F,2,PICK,5000,35,no
+,Zone C,,,London Hub,,,C1,3,A,G,1,QUARANTINE,2000,20,yes
+,Zone C,,,London Hub,,,C2,3,B,G,2,BULK,8000,55,no
+,Zone D,,,London Hub,,,D1,4,A,H,1,BULK,9000,60,yes
+,Zone D,,,London Hub,,,D2,4,B,H,2,PICK,4000,25,no
+,,,,London Hub,,,E1,5,A,I,1,BULK,10000,75,yes
+,,,,London Hub,,,E2,5,B,I,2,PICK,3000,15,no
